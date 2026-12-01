@@ -113,49 +113,41 @@ Sunday                   1079 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Amman
 
 💬 Programming Languages: 
-YAML                     1 hr 6 mins         ███████░░░░░░░░░░░░░░░░░░   28.52 % 
-TypeScript               55 mins             ██████░░░░░░░░░░░░░░░░░░░   23.78 % 
-Python                   51 mins             ██████░░░░░░░░░░░░░░░░░░░   22.08 % 
-JSON                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
-Dart                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Dart                     9 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 50 mins       ██████████████████░░░░░░░   72.93 % 
-Cursor                   1 hr                ██████░░░░░░░░░░░░░░░░░░░   25.62 % 
-Cursor Agent             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Cursor                   8 mins              ██████████████████████░░░   86.52 % 
+Cursor Agent             1 min               ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
 
 🐱‍💻 Projects: 
-Chatbot                  1 hr 58 mins        █████████████░░░░░░░░░░░░   50.71 % 
-frontend                 55 mins             ██████░░░░░░░░░░░░░░░░░░░   23.84 % 
-RealEstate               30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-backend                  18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-mobile-user              9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
+mobile-user              9 mins              ████████████████████████░   96.04 % 
+mobile-technician        0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+mobile                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    3 hrs 54 mins       █████████████████████████   100.00 % 
+Linux                    9 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 54 mins (100.0%)
+⏱ AI Coding Time: 9 mins (100.0%)
 
-✍️ 5,225 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 153 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 707,039 Input Tokens, 381,723 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $39.24 Estimated AI Cost This Week
+💵 $0.04 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 54 AI Prompts
+🧠 1 AI Sessions, 4 AI Prompts
 
-Default                  4,560 lines         ██████████████████░░░░░░░   71.54 % 
-Sonnet                   1,814 lines         ███████░░░░░░░░░░░░░░░░░░   28.46 % 
+Default                  153 lines           █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 240 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
+📝 Concise Prompter — average 42 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -172,6 +164,6 @@ Jinja                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 00:37:57 UTC
+ Last Updated on 01/12/2026 08:40:45 UTC
 <!--END_SECTION:waka-->
 
