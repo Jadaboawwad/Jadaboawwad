@@ -113,42 +113,22 @@ Sunday                   1079 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Amman
 
 💬 Programming Languages: 
-Dart                     9 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Cursor                   8 mins              ██████████████████████░░░   86.52 % 
-Cursor Agent             1 min               ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-mobile-user              9 mins              ████████████████████████░   96.04 % 
-mobile-technician        0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
-mobile                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    9 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 mins (100.0%)
-
-✍️ 153 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.04 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 4 AI Prompts
-
-Default                  153 lines           █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 42 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -164,6 +144,6 @@ Jinja                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 08:40:45 UTC
+ Last Updated on 02/12/2026 15:16:32 UTC
 <!--END_SECTION:waka-->
 
