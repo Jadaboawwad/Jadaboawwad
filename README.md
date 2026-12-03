@@ -49,23 +49,23 @@ My documented learning journey through full-stack development at **LTUC ASAC** �
 <!--START_SECTION:wakaall-->
 
 ```txt
-Total Time: 5,336 hrs 10 mins
+Total Time: 5,337 hrs 38 mins
 
-Dart                               2,160 hrs 55 mins     ██████████░░░░░░░░░░░░░░░   39.98 %
-TypeScript                         1,525 hrs 51 mins     ███████░░░░░░░░░░░░░░░░░░   28.23 %
+Dart                               2,161 hrs 23 mins     ██████████░░░░░░░░░░░░░░░   39.97 %
+TypeScript                         1,526 hrs 16 mins     ███████░░░░░░░░░░░░░░░░░░   28.23 %
 Python                             463 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 %
 JavaScript                         351 hrs 55 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.51 %
 CSS                                160 hrs 59 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.98 %
 JSON                               141 hrs 48 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.62 %
-YAML                               116 hrs 43 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
-Bash                               98 hrs 35 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.82 %
-Other                              69 hrs 18 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.28 %
+YAML                               116 hrs 48 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
+Bash                               98 hrs 37 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.82 %
+Other                              69 hrs 21 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.28 %
 Markdown                           66 hrs 41 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.23 %
 HTML                               32 hrs 25 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
 XML                                32 hrs 5 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
 Groovy                             30 hrs 27 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
-Docker                             26 hrs 37 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 %
-Text                               26 hrs 36 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 %
+Docker                             26 hrs 54 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 %
+Text                               26 hrs 44 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 %
 PHP                                15 hrs 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 Go                                 15 hrs 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 TOML                               10 hrs 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
