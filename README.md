@@ -113,48 +113,46 @@ Sunday                   1079 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Amman
 
 💬 Programming Languages: 
-Dart                     33 mins             ████████░░░░░░░░░░░░░░░░░   30.98 % 
-TypeScript               25 mins             ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
-Docker                   16 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
-Text                     15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-YAML                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+Text                     7 mins              ███████████░░░░░░░░░░░░░░   43.52 % 
+Dart                     5 mins              █████████░░░░░░░░░░░░░░░░   36.46 % 
+JSON                     2 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 🔥 Editors: 
-Cursor                   1 hr 24 mins        ████████████████████░░░░░   78.61 % 
-Cursor Agent             19 mins             █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-Claude Code              3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+Cursor                   15 mins             █████████████████████████   98.25 % 
+Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 
 🐱‍💻 Projects: 
-mobile-user              33 mins             ████████░░░░░░░░░░░░░░░░░   31.37 % 
-infrastructure           24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.83 % 
-wefix-backend-mms        19 mins             █████░░░░░░░░░░░░░░░░░░░░   18.35 % 
-terminals                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
-mobile-technician        6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+mobile-technician        6 mins              ███████████░░░░░░░░░░░░░░   42.09 % 
+mobile-user              6 mins              █████████░░░░░░░░░░░░░░░░   37.37 % 
+tools                    1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
+terminals                0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+agent-tools              0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
 
 💻 Operating System: 
-Linux                    1 hr 47 mins        █████████████████████████   100.00 % 
+Linux                    16 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 47 mins (100.0%)
+⏱ AI Coding Time: 16 mins (100.0%)
 
-✍️ 747 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 56 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 38,534 Input Tokens, 3,728 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.30 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 46 AI Prompts
+🧠 2 AI Sessions, 8 AI Prompts
 
-Default                  775 lines           █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Default                  56 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 316 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📄 Detailed Prompter — average 531 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -171,6 +169,6 @@ Jinja                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 03:54:12 UTC
+ Last Updated on 10/12/2026 07:49:09 UTC
 <!--END_SECTION:waka-->
 
