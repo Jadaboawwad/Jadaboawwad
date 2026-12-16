@@ -49,19 +49,19 @@ My documented learning journey through full-stack development at **LTUC ASAC** �
 <!--START_SECTION:wakaall-->
 
 ```txt
-Total Time: 5,340 hrs 15 mins
+Total Time: 5,343 hrs 20 mins
 
-Dart                               2,161 hrs 56 mins     ██████████░░░░░░░░░░░░░░░   39.95 %
-TypeScript                         1,526 hrs 52 mins     ███████░░░░░░░░░░░░░░░░░░   28.22 %
-Python                             463 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 %
+Dart                               2,161 hrs 57 mins     ██████████░░░░░░░░░░░░░░░   39.93 %
+TypeScript                         1,526 hrs 58 mins     ███████░░░░░░░░░░░░░░░░░░   28.20 %
+Python                             463 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 %
 JavaScript                         351 hrs 55 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.50 %
 CSS                                160 hrs 59 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.97 %
-JSON                               141 hrs 50 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.62 %
-YAML                               116 hrs 54 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
+JSON                               141 hrs 52 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.62 %
+YAML                               116 hrs 55 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
 Bash                               98 hrs 50 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
-Other                              71 hrs 2 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.31 %
-Markdown                           66 hrs 52 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.24 %
-HTML                               32 hrs 25 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
+Other                              71 hrs 16 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.32 %
+Markdown                           69 hrs 45 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.29 %
+HTML                               32 hrs 26 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
 XML                                32 hrs 5 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
 Groovy                             30 hrs 27 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
 Text                               27 hrs 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 %
