@@ -49,18 +49,18 @@ My documented learning journey through full-stack development at **LTUC ASAC** �
 <!--START_SECTION:wakaall-->
 
 ```txt
-Total Time: 5,363 hrs 4 mins
+Total Time: 5,364 hrs 56 mins
 
-Dart                               2,163 hrs 11 mins     ██████████░░░░░░░░░░░░░░░   39.80 %
-TypeScript                         1,534 hrs 36 mins     ███████░░░░░░░░░░░░░░░░░░   28.23 %
-Python                             463 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 %
-JavaScript                         352 hrs 4 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.48 %
+Dart                               2,163 hrs 45 mins     ██████████░░░░░░░░░░░░░░░   39.79 %
+TypeScript                         1,534 hrs 44 mins     ███████░░░░░░░░░░░░░░░░░░   28.22 %
+Python                             464 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 %
+JavaScript                         352 hrs 4 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.47 %
 CSS                                161 hrs 2 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.96 %
-JSON                               142 hrs 23 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.62 %
+JSON                               142 hrs 46 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
 YAML                               117 hrs 35 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
-Bash                               99 hrs 13 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
-Markdown                           73 hrs 13 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.35 %
-Other                              72 hrs 46 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
+Bash                               99 hrs 38 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
+Markdown                           73 hrs 14 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.35 %
+Other                              72 hrs 56 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
 HTML                               33 hrs 28 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
 XML                                32 hrs 6 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
 Groovy                             30 hrs 27 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
@@ -70,7 +70,7 @@ PHP                                15 hrs 21 mins        ░░░░░░░�
 Go                                 15 hrs 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 TOML                               10 hrs 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
 Kotlin                             9 hrs 36 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
-Git Config                         8 hrs 43 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 %
+Git Config                         8 hrs 46 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 %
 ```
 
 <!--END_SECTION:wakaall-->
