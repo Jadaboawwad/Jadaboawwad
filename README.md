@@ -49,18 +49,18 @@ My documented learning journey through full-stack development at **LTUC ASAC** �
 <!--START_SECTION:wakaall-->
 
 ```txt
-Total Time: 5,364 hrs 56 mins
+Total Time: 5,365 hrs 9 mins
 
-Dart                               2,163 hrs 45 mins     ██████████░░░░░░░░░░░░░░░   39.79 %
-TypeScript                         1,534 hrs 44 mins     ███████░░░░░░░░░░░░░░░░░░   28.22 %
-Python                             464 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 %
+Dart                               2,163 hrs 50 mins     ██████████░░░░░░░░░░░░░░░   39.79 %
+TypeScript                         1,534 hrs 47 mins     ███████░░░░░░░░░░░░░░░░░░   28.22 %
+Python                             464 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 %
 JavaScript                         352 hrs 4 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.47 %
 CSS                                161 hrs 2 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.96 %
 JSON                               142 hrs 46 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
-YAML                               117 hrs 35 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
+YAML                               117 hrs 40 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
 Bash                               99 hrs 38 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
 Markdown                           73 hrs 14 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.35 %
-Other                              72 hrs 58 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
+Other                              73 hrs 12 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.35 %
 HTML                               33 hrs 28 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
 XML                                32 hrs 6 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 %
 Groovy                             30 hrs 27 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
