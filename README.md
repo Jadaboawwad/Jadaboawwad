@@ -80,10 +80,6 @@ Git Config                         8 hrs 46 mins         ░░░░░░░�
 ## 📊 Weekly Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C369%20hrs%2048%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-435%20hrs%2048%20mins-blue?style=flat)
-
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.12%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
@@ -171,6 +167,6 @@ Jinja                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:51:15 UTC
+ Last Updated on 01/01/2027 23:59:06 UTC
 <!--END_SECTION:waka-->
 
